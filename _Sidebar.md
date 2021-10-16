@@ -12,4 +12,4 @@
 * [MSIDRS]
 * [SIDRS]
 * [KADPH]
-* [Populating the Dictionary as a non MSU depentant mod]
+* [Populating the Dictionary as a non MSU depentant mod](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Populating-the-Dictionary-as-a-non-MSU-depentant-mod)
