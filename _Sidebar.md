@@ -30,5 +30,5 @@
 * [Populating the Dictionary as a non MSU depentant mod](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Populating-the-Dictionary-as-a-non-MSU-depentant-mod)
 # Attributes
 * [DisabledContent](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/%5BDisabledContent%5D)
-* [ConfigurableField]
+* [ConfigurableField](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/%5BConfigurableField%5D)
 * [TokenModifier]
