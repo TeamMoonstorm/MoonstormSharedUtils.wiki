@@ -2,26 +2,32 @@
 * [Module Bases](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Module-Bases)
 * [Content Bases](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Content-Bases)
 * [Item Behavior Crashcourse]
-# Items
-* [Pickups Module]
+# Items & Equipments
+* [PickupsModule]
 * [ItemBase]
-# Equipments
-* [Pickups Module]
 * [EquipmentBase]
 # Elites
-* [Elite Module]
-* [Elite Equipment Base]
+* [EliteModule]
+* [EliteEquipmentBase]
 * [MSEliteDef]
 * [MSAspectAbilityDataHolder]
 # Buffs
 * [BuffBase]
-* [Buffs Module]
+* [BuffsModule]
 # Projectiles
 * [ProjectileBase]
+* [ProjectilesModule]
 # Artifacts
 * [ArtifactBase]
-# Survivors
+* [ArtifactsModule]
+# Survivors & Enemies
+* [CharacterBase]
+* [MonsterBase]
 * [SurvivorBase]
+* [CharacterModule]
+# Stages
+* [StageBase]
+* [StagesModule]
 # Item Displays
 * [ItemDisplayModule]
 * [MSIDRS]
