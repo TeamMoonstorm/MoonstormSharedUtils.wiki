@@ -29,6 +29,6 @@
 * [KADPH]
 * [Populating the Dictionary as a non MSU depentant mod](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Populating-the-Dictionary-as-a-non-MSU-depentant-mod)
 # Attributes
-* [DisabledContent]
+* [DisabledContent](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/%5BDisabledContent%5D)
 * [ConfigurableField]
-* [DynamicDescription]
+* [TokenModifier]
