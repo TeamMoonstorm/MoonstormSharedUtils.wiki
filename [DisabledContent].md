@@ -1,4 +1,4 @@
-The [DisabledContent] is an "Decorative" (Has no methods inside and holds no information) that's main purpose is to disable a specific content class to be loaded from it's respective module base.
+The [DisabledContent] is an "Decorative" Attribute (Has no methods inside and holds no information) that's main purpose is to disable a specific content class to be loaded from it's respective module base.
 
 The DisabledContent attribute is valid on only Classes, below is an example of a class that's decorated with the DisabledContent attribute.
 
