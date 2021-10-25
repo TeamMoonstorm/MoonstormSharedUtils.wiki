@@ -1,13 +1,13 @@
 
 # List of Contents:
 
-* What are item behaviors
-* Example of ItemBehaviors
-* Why ItemBehaviors
-* What Interfaces
-* How ItemBehaviors are added
-* How ItemBehaviors are used in MSU
-* Closing words
+* [What are item behaviors](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse#what-are-item-behaviors)
+* [Example of ItemBehaviors](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse#examples-of-itembehaviors)
+* [Why ItemBehaviors](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse#why-itembehaviors)
+* [What Interfaces](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse#what-interfaces)
+* [How ItemBehaviors are added](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse#how-itembehaviors-are-added)
+* [How ItemBehaviors are used in MSU](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse#how-itembehaviors-are-used-in-msu)
+* [Closing words](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse#closing-words)
 
 # What are item behaviors
 Item Behaviors are a type of Monobehavior that is found inside the CharacterBody component (CharacterBody.ItemBehavior). The ItemBehavior inherits from the MonoBehavior class of unity, which means it works as a component, and inherits all the utilities a component has, such as having access to OnDestroy(), Start(), Update(), FixedUpdate(), LateUpdate(), etc.
