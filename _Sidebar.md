@@ -1,7 +1,7 @@
 # Getting Started
 * [Module Bases](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Module-Bases)
 * [Content Bases](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Content-Bases)
-* [Item Behavior Crashcourse]
+* [Item Behavior Crashcourse](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse)
 # Items & Equipments
 * [PickupsModule]
 * [ItemBase]
