@@ -24,3 +24,4 @@ There are a total of 10 Content Bases.
 |[MonsterBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/MonsterBase.cs)|MSMonsterDirectorCardHolder; GameObject(BodyP Prefab); GameObject(Master Prefab)|No|Inherits from CharacterBase. MonsterDirectorCardHolder holds the director cards for your monster
 |[ProjectileBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/ProjectileBase.cs)|GameObject(Projectile Prefab)|No||
 |[SurvivorBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/SurvivorBase.cs)|SurvivorDef; GameObject(Body Prefab); GameObject(Master Prefab)|No|Inherits From CharacterBase
+|[StageBase]()|SceneDef|No|Scene Def accepts Scene Definitions from ROS|
