@@ -36,7 +36,7 @@ While a lot of items in RoR2 are written in separate classes, there are *some* i
 	* Little Disciple
 
 # Why ItemBehaviors
-ItemBehaviors by themselves are a powerful tool that's underutilized in vanilla Risk of Rain 2 mainly due to the spaghetti like nature of the code. ItemBehaviors allow you to potentially write all the needed code for an item in a single class, most of the time without the need of using on hooks for hooking onto basic unity methods via RoR2Application (Such as RoR2Application.onUpdate).
+ItemBehaviors by themselves are a powerful tool. ItemBehaviors allow you to potentially write all the needed code for an item in a single class, most of the time without the need of using on hooks for hooking onto basic unity methods via RoR2Application (Such as RoR2Application.onUpdate).
 
 Not only that, since ItemBehaviors inherit from monobehavior, they themselves have the ability to use the plethora of Interfaces that Risk of Rain 2 has, most of these interfaces completely negate the need of using hooks for most of an item's functionality. and since the item behavior itself only affects the body its attached to, There's no need to write complex systems to make sure whatever body contains enough stacks of an item.
 
