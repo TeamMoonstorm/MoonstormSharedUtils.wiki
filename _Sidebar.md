@@ -37,4 +37,4 @@
 # Attributes
 * [DisabledContent](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/%5BDisabledContent%5D)
 * [ConfigurableField](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/%5BConfigurableField%5D)
-* [TokenModifier]
+* [TokenModifier](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/%5BTokenModifier%5D)
