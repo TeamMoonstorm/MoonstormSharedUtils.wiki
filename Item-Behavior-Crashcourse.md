@@ -14,7 +14,7 @@ Item Behaviors are a type of Monobehavior that is found inside the CharacterBody
 
 There are 2 key aspects that separate the ItemBehavior from the MonoBehavior component, and that's the inclusion of 2 special fields:
 * body: the "body" field is part of the itemBehavior class and always points to the CharacterBody the component is attached to.
-* stack: the "stack" field is also part of the itemBehavior class and always points to the amount of stacks the CharacterBody has in their inventory.
+* stack: the "stack" field is also part of the itemBehavior class and always represents the amount of stacks the CharacterBody has in their inventory.
 
 # Examples of ItemBehaviors
 
