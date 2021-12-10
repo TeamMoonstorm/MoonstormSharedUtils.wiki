@@ -14,14 +14,16 @@ Content Bases work alongside their respective module bases. The module base that
 There are a total of 10 Content Bases.
 |Content Name|Abstract Property Types|Can use ItemBehaviors |Notes|
 |--|--|--|--|
-|[ArtifactBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/ArtifactBase.cs)|ArtifactDef|No| |
-|[BuffBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/BuffBase.cs)|BuffDef|Yes|You should create a static buffDef field and populate it.
-|[CharacterBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/CharacterBase.cs)|GameObject(Body Prefab); GameObject(Master Prefab)|No|You should probably use SurvivorBase or MonsterBase instead.
-|[DamageTypeBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/DamageTypeBase.cs)|ModdedDamageType|No|Contains Virtual methods for using Delegates/Hooks. The Abstract method called "GetDamageType" should return your ModdedDamageType|
-|[EliteEquipmentBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/EliteEquipmentBase.cs)|EliteDef; MSAspectAbilityData; EquipmentDef|Yes|Inherits from EquipmentBase, MSAspectAbilityData can be left null, since its just for supporting Aspect Abilities. (MSAspectAbilityData will be deprecated in the future)
-|[EquipmentBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/EquipmentBase.cs)|EquipmentDef|Yes|Contains a virtual method for writing the Equipment logic, called FireAction.|
-|[ItemBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/ItemBase.cs)|ItemDef|Yes||
-|[MonsterBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/MonsterBase.cs)|MSMonsterDirectorCardHolder; GameObject(BodyP Prefab); GameObject(Master Prefab)|No|Inherits from CharacterBase. MonsterDirectorCardHolder holds the director cards for your monster
-|[ProjectileBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/ProjectileBase.cs)|GameObject(Projectile Prefab)|No||
-|[SurvivorBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/SurvivorBase.cs)|SurvivorDef; GameObject(Body Prefab); GameObject(Master Prefab)|No|Inherits From CharacterBase
-|[StageBase]()|SceneDef|No|Scene Def accepts Scene Definitions from ROS|
+|ArtifactBase|ArtifactDef|No| Has 2 Abstract methods where you hook and unhook|
+|BuffBase|BuffDef|Yes|You should create a static buffDef field and populate it.
+|CharacterBase|GameObject(Body Prefab); GameObject(Master Prefab)|No|You should probably use SurvivorBase or MonsterBase instead.
+|DamageTypeBase|ModdedDamageType|No|Contains Virtual methods for using Delegates/Hooks. The Abstract method called "GetDamageType" should return your ModdedDamageType|
+|EliteEquipmentBase|EliteDef; EquipmentDef|Yes|Inherits from EquipmentBase
+|EquipmentBase|EquipmentDef|Yes|Contains a virtual method for writing the Equipment logic, called FireAction.|
+|InteractableBase| GameObject(Interactable Prefab); MSInteractableDirectorCard|No||
+|ItemBase|ItemDef|Yes||
+|MonsterBase|MSMonsterDirectorCardHolder; GameObject(Body Prefab); GameObject(Master Prefab)|No|Inherits from CharacterBase. MonsterDirectorCardHolder holds the director cards for your monster
+|ProjectileBase|GameObject (Projectile Prefab)|No||
+|StageBase|SceneDef|No|Scene Def accepts Scene Definitions from ROS|
+|SurvivorBase|SurvivorDef; GameObject(Body Prefab); GameObject(Master Prefab)|No|Inherits From CharacterBase
+|UnlockableBase|MSUnlockableDef|No|Has the ability to have dependencies on other content bases
