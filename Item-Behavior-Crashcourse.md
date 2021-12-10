@@ -88,7 +88,7 @@ The MoonstormItemManager component that MSU adds to each body actually takes car
 The following classes have a virtual method that you can override to add your own logic for adding an item behavior.
 * [ItemBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/ItemBase.cs) - [Example](https://github.com/swuff-star/LostInTransit/blob/5557a9c9c0f9ee701a19dc03aa378df6c731e7ad/LIT/Assets/LostInTransit/Modules/Pickups/Items/TelescopicSight.cs#L39-L109)
 * [EquipmentBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/EquipmentBase.cs) - [Example](https://github.com/swuff-star/LostInTransit/blob/5557a9c9c0f9ee701a19dc03aa378df6c731e7ad/LIT/Assets/LostInTransit/Modules/Pickups/Equipments/AffixBlighted.cs#L33-L55)
-* [BuffBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/BuffBase.cs) - [Example](https://github.com/swuff-star/LostInTransit/blob/master/LIT/Assets/LostInTransit/Modules/Buffs/BuffTypes/AffixFrenzied.cs)
+* [BuffBase](https://github.com/TeamMoonstorm/MoonstormSharedUtils/blob/main/MSU/Modules/ContentBases/BuffBase.cs) - [Example](https://github.com/swuff-star/LostInTransit/blob/67c0340a59ec50a35f2ea559c332eca9fca67c57/LIT/Assets/LostInTransit/Modules/Buffs/BuffTypes/AffixFrenzied.cs#L23-L133)
 
 # Closing Words
 Item behaviors in general are an extremely useful tool that, if used correctly, can be used to cover the basis of most common modded content in Risk of Rain 2.
