@@ -10,7 +10,6 @@
 * [EliteModule]
 * [EliteEquipmentBase]
 * [MSEliteDef]
-* [MSAspectAbilityDataHolder]
 # Buffs
 * [BuffBase]
 * [BuffsModule]
