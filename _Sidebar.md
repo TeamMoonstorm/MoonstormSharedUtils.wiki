@@ -2,7 +2,7 @@
 * [Module Bases](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Module-Bases)
 * [Content Bases](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Content-Bases)
 * [Item Behavior Crashcourse](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Item-Behavior-Crashcourse)
-* [ContentPack Autopopulating]()
+* [ContentPack Autopopulating](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/ContentPack-Autopopulating)
 # Items & Equipments
 * [PickupsModule]
 * [ItemBase]
