@@ -17,7 +17,7 @@ While the ContentBase takes care of representing a content piece in an abstract 
 
 As a general rule of thumb, almost all if not all content base classes have their specific module bases.
 
-More information about the content bases can be found [here]()
+More information about the module bases can be found [here](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Module-Bases)
 
 Due to their abstract nature, this means that anyone is free to **inherit** from the ModuleBase class and create a SubClass for their own needs.
 
