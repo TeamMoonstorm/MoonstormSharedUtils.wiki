@@ -1,5 +1,5 @@
 # MSU 101
-* [The modules and content relationship]
+* [The modules and content relationship](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/The-modules-and-content-relationship)
 * [Module Bases](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Module-Bases)
 * [Content Bases](https://github.com/TeamMoonstorm/MoonstormSharedUtils/wiki/Content-Bases)
 * [Loaders]
